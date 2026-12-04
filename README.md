@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Neon Waving/Hacker Banner (Keeps Dictator5869 functional link) -->
-  <img src="https://ishan-rest.vercel.app/svg/banner/hacker2/Dictator5869" width="100%" alt="Neon Banner" />
+  <!-- Neon Waving/Hacker Banner -->
+  <img src="https://ishan-rest.vercel.app/svg/banner/hacker2/TaterBytes" width="100%" alt="Neon Banner" />
 
   <br />
 
@@ -13,9 +13,9 @@
 ---
 
 ### 💻 About Me
-* 👨‍👧 **Father & Creator:** Inspired by fatherhood to build practical, child-safe applications, simplified interfaces, and safer digital environments for kids.
-* 🛠️ **Background:** Started with custom Discord bots for gaming communities, evolving into building robust desktop utilities, automation scripts, and standalone applications.
-* 🤖 **AI Collaboration:** I leverage AI for troubleshooting, bouncing ideas, and refining logic — never raw, unreviewed "vibe coding."
+- 👨‍👧 **Father & Creator:** Inspired by fatherhood to build practical, child-safe applications, simplified interfaces, and safer digital environments for kids.
+- 🛠️ **Background:** Started with custom Discord bots for gaming communities, evolving into building robust desktop utilities, automation scripts, and standalone applications.
+- 🤖 **AI Collaboration:** I leverage AI as a team member for troubleshooting, bouncing ideas, and refining logic—never raw, unreviewed "vibe coding." I write and own the code.
 
 ---
 
@@ -32,21 +32,14 @@
 
 ### 🚀 Active Projects
 
-* **[SimpleLauncher](https://github.com/Dictator5869/SimpleLauncher):** An open-source, user-friendly Windows desktop launcher built with C# focused on a child-friendly experience.
-* **Custom Utilities:** Various C# desktop tools for system tray management, audio routing, and workflow automation.
+- **[SimpleLauncher](https://github.com/TaterBytes/SimpleLauncher):** An open-source, user-friendly Windows desktop launcher built with C# focused on a child-friendly experience.
+- **Custom Utilities:** Various C# desktop tools for system tray management, audio routing, and workflow automation.
 
 ---
 
 ### 💬 Connect & Community
 
-* Join the community and hang out
-<br/><div align="center">
-   <div style="margin-top: 10px;">
-     <a href="https://discord.gg/AP2tPV49E" target="_blank">
-                <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community" />
-            </a>
-        </div>
-  </div>
+- Join the community or hang out on **[Discord](https://discord.gg/AP2tPV49E)**!
 
 ---
 
@@ -55,7 +48,6 @@ If you believe in creating a safer internet for the next generation, feel free t
 
 <div align="center">
   <div style="margin-top: 10px;">
-    <!-- Ko-fi links back to Dictator5869 so support routes correctly -->
     <a href="https://ko-fi.com/Dictator5869" target="_blank">
         <img src="https://img.shields.io/badge/Donate-Ko--fi-ff5f5f?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" />
     </a>
