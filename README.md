@@ -1,13 +1,5 @@
 <div align="center">
-
-  <!-- Neon Waving/Hacker Banner -->
-  <img src="https://ishan-rest.vercel.app/svg/banner/hacker2/TaterBytes" width="100%" alt="Neon Banner" />
-
-  <br />
-
-  <!-- Neon Typing Animation -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=bc13fe&center=true&vCenter=true&width=500&lines=Building+Safer+Tech;Protecting+the+Next+Gen;WinForms+%2B+Python;CSS+%2F+HTML+Veteran" alt="Typing SVG" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6a0dad,100:bc13fe&height=200&section=header&text=TaterBytes&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building+Safer+Tech+Protecting+the+Next+Gen&descAlignY=60&descSize=20" width="100%" alt="TaterBytes Banner" />        
 </div>
 
 ---
