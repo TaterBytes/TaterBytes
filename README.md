@@ -1,9 +1,3 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:50C878,50:006400,100:50C878&height=200&section=header&text=TaterBytes&fontSize=55&fontColor=Adff2f&animation=fadeIn&fontAlignY=38&desc=Building+Safer+Tech+Protecting+the+Next+Gen&descAlignY=60&descSize=20" width="100%" alt="TaterBytes Banner" />        
-</div>
-
----
-
 ### 💻 About Me
 - 👨‍👧 **Father & Creator:** Inspired by fatherhood to build practical, child-safe applications, simplified interfaces, and safer digital environments for kids.
 - 🛠️ **Background:** Started with custom Discord bots for gaming communities, evolving into building robust desktop utilities, automation scripts, and standalone applications.
