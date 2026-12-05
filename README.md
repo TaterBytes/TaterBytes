@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6a0dad,100:bc13fe&height=200&section=header&text=TaterBytes&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building+Safer+Tech+Protecting+the+Next+Gen&descAlignY=60&descSize=20" width="100%" alt="TaterBytes Banner" />        
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:50C878,50:006400,100:50C878&height=200&section=header&text=TaterBytes&fontSize=55&fontColor=Adff2f&animation=fadeIn&fontAlignY=38&desc=Building+Safer+Tech+Protecting+the+Next+Gen&descAlignY=60&descSize=20" width="100%" alt="TaterBytes Banner" />        
 </div>
 
 ---
